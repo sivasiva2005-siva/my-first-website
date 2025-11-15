@@ -1,0 +1,155 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    font-family: 'Sansation',sans-serif;
+    background-image:url("https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI1LTA1L3Jhd3BpeGVsX29mZmljZV8zMF9hYnN0cmFjdF9ncmFkaWVudF93aGl0ZV9iYWNrZ3JvdW5kX3ZlY3Rvcl9wcl9kZGY3ZTJiNC0wMjU3LTRjMTUtOWFjNS0xMmQwZTA0N2E4MWYtam9iMjAyNl8xLW1hbmI5a3pkLmpwZw.jpg");
+}
+.navbar{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom:solid black 1px;
+    gap: 10px;
+    align-items: center;
+    
+
+}
+.title{
+    color: #892de1;
+}
+.navbar2{
+    display: flex;
+    padding: 10px;
+    border: solid black 1px;
+    box-sizing: unset;
+    width: 40%;
+    gap: 10px;
+    align-items: center;
+}
+.navbar2 input{
+    border: none;
+    width: 100%;
+    font-size: 16px;
+}
+.navbar2 input:focus{
+    outline: none;
+}
+.navbar3{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    
+}
+.navbar3 p:hover{
+    cursor: pointer;
+    color: darkgray;
+}
+.cat{
+    display: flex;
+    padding: 10px;
+    border-bottom: solid black 1px;
+    justify-content: space-around;
+    background-color: ;
+}
+.cat p{
+    background-color:darkcyan;
+    color: white;
+    padding: 10px;
+}
+.salesimage img{
+    width: 100%;
+    height: 400px;
+}
+.course-card{
+    width: 270px;
+    background-color:darkgray;
+    border: solid black 1px;
+}
+.course-card img{
+    height: 50%;
+    width: 100%;
+    
+}
+.recommended__container{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+.topic{
+    padding: 10px;
+}
+.topic__container{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+   
+}
+.topic__container p{
+    border: solid black 2px;
+    padding: 10px;
+    flex-grow: 1;
+    flex-basis: 25%;
+    background-color:color-mix(in lch decreasing hue, color percentage, color percentage);
+    border-radius: 30px;
+    
+}
+.popular{
+    padding: 10px;
+}
+.popular__container{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+.footer1{
+    display: flex;
+    gap: 10px;
+}
+.footer2{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    align-items: center;
+}
+.footer{
+    background-color: black;
+    padding: 30px;
+    color: white;
+    padding: 30x;
+}
+.footer1 p{
+    margin: 20px;
+}
+
+.cat p:hover{
+    cursor: pointer;
+    background-color: darkorchid;
+   }
+   .topic__container p:hover{
+    background-color: aquamarine;
+    cursor: pointer;
+   }
+   .course-card :hover{
+    cursor: pointer;
+    background-color: aquamarine;
+   }
+   .second{
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 63px;
+
+   }
+   .f1 p:hover{
+    cursor: pointer;
+   }
+   .f2 p:hover{
+    cursor: pointer;
+   }
+   
